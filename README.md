@@ -4,11 +4,11 @@
 
 **A Home for Your Plants — Production-Grade D2C Indoor Plant Storefront & Botanical Consultation Platform**
 
-[![Live Demo](https://img.shields.io/badge/Live-mygreennest.vercel.app-123524?style=flat-square&logo=vercel&logoColor=white)](https://mygreennest.vercel.app)
-[![Next.js](https://img.shields.io/badge/Next.js-15%20App%20Router-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19-1D5239?style=flat-square&logo=react&logoColor=white)](https://react.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-B85632?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Firebase Auth](https://img.shields.io/badge/Auth-Firebase%20%2B%20Demo%20Mode-9A6B16?style=flat-square&logo=firebase&logoColor=white)](https://firebase.google.com/)
+[![Live Demo](https://badgen.net/badge/Live/mygreennest.vercel.app/123524)](https://mygreennest.vercel.app)
+[![Next.js](https://badgen.net/badge/Next.js/15%20App%20Router/000000)](https://nextjs.org/)
+[![React](https://badgen.net/badge/React/19/1D5239)](https://react.dev/)
+[![Tailwind CSS](https://badgen.net/badge/Tailwind%20CSS/v4/B85632)](https://tailwindcss.com/)
+[![Firebase Auth](https://badgen.net/badge/Auth/Firebase%20%2B%20Demo%20Mode/9A6B16)](https://firebase.google.com/)
 
 [Live Application](https://mygreennest.vercel.app) · [Product Specification](./PRODUCT.md) · [Design System](./DESIGN.md) · [API Reference](#api-reference)
 
