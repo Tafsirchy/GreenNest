@@ -1,24 +1,29 @@
-import React, { useContext } from "react";
+"use client";
+
+import React, { useContext, useEffect } from "react";
+import { usePathname, useRouter } from "next/navigation";
 import { AuthContext } from "./AuthProvider";
-import { Navigate, useLocation } from "react-router";
-import Loading from "../Components/Loading";
+import { DashboardSkeleton } from "../Components/Skeletons";
 
 const PrivateRoute = ({ children }) => {
   const { user, loading } = useContext(AuthContext);
+  const router = useRouter();
+  const pathname = usePathname();
 
-  const location = useLocation();
+  const isAuthenticated = Boolean(user && (user.email || user.uid));
 
-  if (loading) {
-    return (
-      <div className="flex justify-center items-center min-h-screen">
-        <Loading></Loading>
-      </div>
-    );
+  useEffect(() => {
+    if (!loading && !isAuthenticated) {
+      const nextParam = pathname ? `?next=${encodeURIComponent(pathname)}` : "";
+      router.replace(`/auth/login${nextParam}`);
+    }
+  }, [loading, isAuthenticated, pathname, router]);
+
+  if (loading || !isAuthenticated) {
+    return <DashboardSkeleton />;
   }
-  if (user && user.email) {
-    return children;
-  }
-  return <Navigate state={location.pathname} to="/auth/login"></Navigate>;
+
+  return children;
 };
 
 export default PrivateRoute;
